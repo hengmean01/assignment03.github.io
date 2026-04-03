@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: bold;
+  color: #1877f2;
+  font-size: 20px;
+}
+
+.search {
+  width: 300px;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #f0f2f5;
+}
+
+.nav-icons span {
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.container {
+  display: grid;
+  grid-template-columns: 350px 1fr 250px;
+  gap: 20px;
+  padding: 10px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.sidebar li {
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sidebar li:hover,
+.sidebar .active {
+  background: #e4e6eb;
+}
+
+/* FEED */
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* POST BOX */
+.post-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.post-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #f0f2f5;
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* POST */
+.post {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.post img {
+  width: 100%;
+  border-radius: 10px;
+  
+}
+
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  color: gray;
+}
+
+/* RIGHT SIDEBAR */
+.right .ad {
+  background: #f0f2f5;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.username{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profile img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #ccc;
+}
+.post-header img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #ccc;
+}
+.profile-name {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
